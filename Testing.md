@@ -6,8 +6,8 @@ Tester: ...
 
 ### Gtk+ 2
 
-Test case  | App Version | Result
-------------- | ------------- |-----
+Test case  | App Version | Result | Explanation
+------------- | ------------- |----- | ----
 Firefox @ Search box | 36.0.4 | :heavy_check_mark:
 Firefox @ Facebook comment box  |  | :heavy_check_mark:
 Firefox @ Google Docs  |  | 
@@ -27,8 +27,8 @@ LibreOffice Writer || :heavy_check_mark:
 
 ### Gtk+ 3
 
-Test case  | App Version | Result
-------------- | ------------- |-----
+Test case  | App Version | Result | Explanation
+------------- | ------------- |----- | ----
 Gedit | | :heavy_check_mark:
 GNOME Shell @ Search box  |  |
-GNOME Terminal  |  |
+GNOME Terminal  | 3.14.2 | :x: | Doesn't seem to load the plugin, raw key press echoed.
