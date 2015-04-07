@@ -27,3 +27,4 @@ Pluma |
 Geany |
 Inkscape 0.91's text tool (F8) |
 Gimp 2.8's text tool |
+LibreOffice Writer |
