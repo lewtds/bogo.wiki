@@ -8,27 +8,27 @@ Tester: ...
 
 Test case  | App Version | Result
 ------------- | ------------- |-----
-Firefox @ Search box | |
-Firefox @ Facebook comment box  |  |
-Firefox @ Google Docs  |  |
-Firefox @ https://gist.github.com | |
-Firefox @ https://gist.github.com with ACE Editor enabled ||
-Chromium @ Search box ||
+Firefox @ Search box | 36.0.4 | :heavy_check_mark:
+Firefox @ Facebook comment box  |  | :heavy_check_mark:
+Firefox @ Google Docs  |  | 
+Firefox @ https://gist.github.com | | :heavy_check_mark:
+Firefox @ https://gist.github.com with ACE Editor enabled || :heavy_check_mark:
+Chromium @ Search box || :heavy_check_mark:
 Chromium @ Facebook comment box  | |
 Chromium @ Google Docs  | |
 Chromium @ https://gist.github.com | |
 Chromium @ https://gist.github.com with ACE Editor enabled ||
-Terminator | |
-Pluma ||
-Geany ||
-Inkscape's text tool (F8) ||
-Gimp's text tool ||
-LibreOffice Writer ||
+Terminator | | :heavy_check_mark:
+Pluma || :heavy_check_mark:
+Geany || :heavy_check_mark:
+Inkscape's text tool (F8) || :heavy_check_mark:
+Gimp's text tool || :heavy_check_mark:
+LibreOffice Writer || :heavy_check_mark:
 
 ### Gtk+ 3
 
 Test case  | App Version | Result
 ------------- | ------------- |-----
-Gedit | |
+Gedit | | :heavy_check_mark:
 GNOME Shell @ Search box  |  |
 GNOME Terminal  |  |
