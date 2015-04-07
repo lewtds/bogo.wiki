@@ -24,6 +24,7 @@ Geany || :heavy_check_mark:
 Inkscape's text tool (F8) || :heavy_check_mark:
 Gimp's text tool || :heavy_check_mark:
 LibreOffice Writer || :heavy_check_mark:
+Sublime Text 3 | Build 3059 | :x: | Cannot commit text
 
 ### Gtk+ 3
 
