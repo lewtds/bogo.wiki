@@ -8,23 +8,31 @@ Commit: ...
 
 Tester: ...
 
-### Gtk 2
+### Gtk+ 2
 
-Test case  | Result
-------------- | -------------
-Firefox @ Search box |
-Firefox @ Facebook comment box  | 
-Firefox @ Google Docs  | 
-Firefox @ https://gist.github.com | 
-Firefox @ https://gist.github.com with ACE Editor enabled |
-Chromium @ Search box |
-Chromium @ Facebook comment box  | 
-Chromium @ Google Docs  | 
-Chromium @ https://gist.github.com | 
-Chromium @ https://gist.github.com with ACE Editor enabled |
-Terminator | 
-Pluma |
-Geany |
-Inkscape 0.91's text tool (F8) |
-Gimp 2.8's text tool |
-LibreOffice Writer |
+Test case  | App Version | Result
+------------- | ------------- |-----
+Firefox @ Search box | |
+Firefox @ Facebook comment box  |  |
+Firefox @ Google Docs  |  |
+Firefox @ https://gist.github.com | |
+Firefox @ https://gist.github.com with ACE Editor enabled ||
+Chromium @ Search box ||
+Chromium @ Facebook comment box  | |
+Chromium @ Google Docs  | |
+Chromium @ https://gist.github.com | |
+Chromium @ https://gist.github.com with ACE Editor enabled ||
+Terminator | |
+Pluma ||
+Geany ||
+Inkscape's text tool (F8) ||
+Gimp's text tool ||
+LibreOffice Writer ||
+
+### Gtk+ 3
+
+Test case  | App Version | Result
+------------- | ------------- |-----
+Gedit | |
+GNOME Shell @ Search box  |  |
+GNOME Terminal  |  |
