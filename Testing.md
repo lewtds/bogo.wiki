@@ -1,8 +1,6 @@
 Test phrase (try to type it in as fast as possible): _Không có loài vật nào thường được công chúng biết đến nhiều như con mèo_.
 
-Commit: ...
-
-Tester: ...
+Commit: https://github.com/lewtds/bogo/commit/d94c47f9c83be0d9649be02a6e7f1ee5961f01b6
 
 ### Gtk+ 2
 
