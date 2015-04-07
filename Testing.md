@@ -8,14 +8,14 @@ Test case  | App Version | Result | Explanation
 ------------- | ------------- |----- | ----
 Firefox @ Search box | 36.0.4 | :heavy_check_mark:
 Firefox @ Facebook comment box  |  | :heavy_check_mark:
-Firefox @ Google Docs  |  | 
+Firefox @ Google Docs  |  |  :heavy_check_mark: 
 Firefox @ https://gist.github.com | | :heavy_check_mark:
 Firefox @ https://gist.github.com with ACE Editor enabled || :heavy_check_mark:
 Chromium @ Search box |  41.0.2272.101 | :heavy_check_mark:
 Chromium @ Facebook comment box  | | :heavy_check_mark: 
 Chromium @ Google Docs  | | :x: | Can't commit after backspaces are sent
-Chromium @ https://gist.github.com || :question: | Some syncing anomalies when typing fast
-Chromium @ https://gist.github.com with ACE Editor enabled | | :question: | -
+Chromium @ https://gist.github.com || :heavy_check_mark:  | 
+Chromium @ https://gist.github.com with ACE Editor enabled | | :heavy_check_mark: | -
 Terminator | 0.97 | :heavy_check_mark:
 Pluma | 1.8.1 | :heavy_check_mark:
 Geany | 1.24.1 | :heavy_check_mark:
