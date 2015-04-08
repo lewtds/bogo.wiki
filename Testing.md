@@ -32,4 +32,4 @@ Test case  | App Version | Result | Explanation
 Gedit | 3.14.3 | :heavy_check_mark:
 GNOME Shell @ Search box  | 3.14.3  | :heavy_check_mark: 
 GNOME Terminal  | 3.14.2 | :x: | Doesn't seem to load the plugin, raw key press echoed.
-GNOME Web (epiphany) | 3.14.2 | :x: | meof -> meè
+GNOME Web (epiphany) | 3.14.2 | :x: | meof -> meè (every time)
