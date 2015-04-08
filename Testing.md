@@ -7,13 +7,13 @@ Commit: https://github.com/lewtds/bogo/commit/d94c47f9c83be0d9649be02a6e7f1ee596
 Test case  | App Version | Result | Explanation
 ------------- | ------------- |----- | ----
 Firefox @ Search box | 36.0.4 | :heavy_check_mark:
-Firefox @ Facebook comment box  |  | :heavy_check_mark:
+Firefox @ Facebook comment box  |  | :question: | sometimes the backspaces will not be processed: 'khongông'
 Firefox @ Google Docs  |  |  :heavy_check_mark: 
 Firefox @ https://gist.github.com | | :heavy_check_mark:
 Firefox @ https://gist.github.com with ACE Editor enabled || :heavy_check_mark:
 Chromium @ Search box |  41.0.2272.101 | :heavy_check_mark:
 Chromium @ Facebook comment box  | | :heavy_check_mark: 
-Chromium @ Google Docs  | | :x: | Can't commit after backspaces are sent
+Chromium @ Google Docs  | | :question: | Sometimes, one more unanticipated backspace will be processed: 'kông' instead of 'không'
 Chromium @ https://gist.github.com || :heavy_check_mark:  | 
 Chromium @ https://gist.github.com with ACE Editor enabled | | :heavy_check_mark: | -
 Terminator | 0.97 | :heavy_check_mark:
