@@ -1,4 +1,4 @@
-Test phrase (try to type it in as fast as possible): _Không có loài vật nào thường được công chúng biết đến nhiều như con mèo_.
+Test phrase (try to type it in as fast as possible): _Không có loài vật nào thường được công chúng biết đến nhiều như con mèo_ (Khoong cos loaif vaatj naof thuowngf duowcj coong chungs bieets ddeens nhieeuf nhuw con meof).
 
 Commit: https://github.com/lewtds/bogo/commit/7cb2d33039f757ec3030055824f2069112486617
 
