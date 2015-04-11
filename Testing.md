@@ -21,7 +21,7 @@ Pluma | 1.8.1 | :heavy_check_mark:
 Geany | 1.24.1 | :heavy_check_mark:
 Inkscape's text tool (F8) | 0.91 | :heavy_check_mark:
 Gimp's text tool | 2.8.14 | :heavy_check_mark:
-LibreOffice Writer | 4.3.6.2 | :heavy_check_mark:
+LibreOffice Writer with GNOME extension | 4.3.6.2 | :heavy_check_mark:
 Sublime Text 3 | Build 3059 | :x: | Cannot commit text
 GVim | 7.4.663 | :heavy_check_mark: 
 
