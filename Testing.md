@@ -1,13 +1,13 @@
 Test phrase (try to type it in as fast as possible): _Không có loài vật nào thường được công chúng biết đến nhiều như con mèo_ (Khoong cos loaif vaatj naof thuowngf duowcj coong chungs bieets ddeens nhieeuf nhuw con meof).
 
-Commit: https://github.com/lewtds/bogo/commit/7cb2d33039f757ec3030055824f2069112486617
+https://github.com/lewtds/bogo/commit/ff5b98f3a24a353cff8761d0f09ee5f2c8101374
 
 ### Gtk+ 2
 
 Test case  | App Version | Result | Explanation
 ------------- | ------------- |----- | ----
 Firefox @ Search box | 36.0.4 | :heavy_check_mark:
-Firefox @ Facebook comment box  |  | :question: | sometimes the backspaces will not be processed: 'khongông'
+Firefox @ Facebook comment box  |  | :heavy_check_mark:
 Firefox @ Google Docs  |  |  :heavy_check_mark: 
 Firefox @ https://gist.github.com | | :heavy_check_mark:
 Firefox @ https://gist.github.com with ACE Editor enabled || :heavy_check_mark:
